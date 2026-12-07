@@ -1,8 +1,8 @@
 
-import StudentLayout from './components/StudentLayout'
+import StudentLayout from './components/StudentLayout';
 
 function App() {
-  return <StudentLayout />
+  return <StudentLayout />;
 }
 
-export default App
+export default App;
